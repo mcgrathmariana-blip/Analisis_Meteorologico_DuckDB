@@ -1,0 +1,15 @@
+
+# Entorno virtual
+venv/
+.venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+
+# Bases de datos locales
+*.db
+*.duckdb
+
+# Configuración local de VS Code
+.vscode/
