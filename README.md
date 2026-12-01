@@ -75,7 +75,7 @@ Los resultados muestran que no fue necesario eliminar registros, ya que las vari
 ### 1. Clonar el repositorio
 
 ```bash
-git clone URL_DEL_REPOSITORIO
+git clone https://github.com/mcgrathmariana-blip/Analisis_Meteorologico_DuckDB.git
 ```
 
 ### 2. Ingresar a la carpeta del proyecto
